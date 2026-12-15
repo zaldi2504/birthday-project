@@ -7,7 +7,7 @@ export const config = {
   // Nama kamu (yang membuat website ini)
   namaKamu: 'Zaldi',
   // Nama dia (yang berulang tahun)
-  namaDia: 'Sayang',
+  namaDia: 'Mpiioo',
   // Panggilan sayang yang dipakai di Hero
   panggilan: 'Macan',
   // Tanggal lahir: format YYYY-MM-DD (11 Desember 2005 -> genap 21 tahun di 2026)
